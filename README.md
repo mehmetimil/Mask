@@ -1,0 +1,3 @@
+# Mask
+
+Proje baslangic dosyasi.
